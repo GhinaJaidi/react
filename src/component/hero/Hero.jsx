@@ -6,7 +6,7 @@ function Hero() {
      bg-cyan-400 gap-6 text-white">
         <img src={avatar} alt="Avatar" className="w-48" />
         <h1 className="text-[64px] font-bold">START BOOTSTRAP</h1>
-        <Divider></Divider>
+        <Divider light></Divider>
         <p className="text-[24px] font-medium">Graphic Artist - Web Designer - Illustrator</p>
     </section>
 }
