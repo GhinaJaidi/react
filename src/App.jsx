@@ -2,6 +2,7 @@ import Header from "./component/header/Header";
 import Hero from "./component/hero/Hero";
 import Portfolio from "./component/portfolio/Portfolio.jsx";
 import About from "./component/about/About.jsx";
+import Contact from "./component/contact/Contact.jsx";
 
 function App() {
   return <>
@@ -9,6 +10,7 @@ function App() {
     <Hero></Hero>
     <Portfolio></Portfolio>
     <About></About>
+    <Contact></Contact>
   </>
 }
 
