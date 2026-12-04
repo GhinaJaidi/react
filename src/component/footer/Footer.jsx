@@ -13,15 +13,22 @@ function Footer() {
             </p>
         </div>
 
-        <div className="flex flex-col p-4 sm:p-6 gap-5">
+        <div className="flex flex-col p-4 sm:p-6 gap-3">
             <h4 className="text-xl sm:text-2xl font-bold">Around the Web</h4>
-            <div className="grid grid-cols-4 items-center gap-3 sm:gap-4 p-3 sm:p-4">
-                <img src={drobbble} alt="" className="w-full aspect-square border rounded-full p-4 object-contain" />
-                <img src={facebook} alt="" className="w-full aspect-square border rounded-full p-4 object-contain" />
-                <img src={linkedin} alt="" className="w-full aspect-square border rounded-full p-4 object-contain" />
-                <img src={twitter} alt="" className="w-full aspect-square border rounded-full p-4 object-contain" />
+            <div className="flex items-center justify-center gap-2 sm:gap-3">
+                <a href="#" className="flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 border rounded-full">
+                    <img src={drobbble} alt="Dribbble" className="w-4 h-4 sm:w-5 sm:h-5 object-contain" />
+                </a>
+                <a href="#" className="flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 border rounded-full">
+                    <img src={facebook} alt="Facebook" className="w-4 h-4 sm:w-5 sm:h-5 object-contain" />
+                </a>
+                <a href="#" className="flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 border rounded-full">
+                    <img src={linkedin} alt="LinkedIn" className="w-4 h-4 sm:w-5 sm:h-5 object-contain" />
+                </a>
+                <a href="#" className="flex items-center justify-center w-9 h-9 sm:w-11 sm:h-11 border rounded-full">
+                    <img src={twitter} alt="Twitter" className="w-4 h-4 sm:w-5 sm:h-5 object-contain" />
+                </a>
             </div>
-
         </div>
 
         <div className="flex flex-col p-4 sm:p-6 gap-5">

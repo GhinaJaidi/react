@@ -23,7 +23,7 @@ function Contact() {
                     <textarea className="w-full border-b p-3 rounded" placeholder="Enter your message here..." />
                 </div>
 
-                <button className="bg-[#1abc9c] text-white px-6 py-3 rounded-2xl">
+                <button className="bg-[#1abc9c] text-white px-6 py-3 rounded-2xl cursor-pointer">
                     Send
                 </button>
 
