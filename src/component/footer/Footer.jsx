@@ -25,7 +25,7 @@ function Footer() {
                     Freelance is a free to use, MIT licensed Bootstrap theme created by
                     <span className="cursor-pointer border-b"> Start Bootstrap</span>.
                 </p>
-            </div>
+            </div> 
 
             <div className="col-span-1 md:col-span-2 lg:col-span-3 bg-blue-950 p-6 text-sm font-medium">
                 Copyright © Your Website 2023
